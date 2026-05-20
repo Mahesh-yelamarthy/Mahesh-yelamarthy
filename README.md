@@ -1,16 +1,77 @@
-## Hi there 👋
+# Hi, I'm Mahesh 👋
 
-<!--
-**Mahesh-yelamarthy/Mahesh-yelamarthy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Production Engineering / SRE focused engineer passionate about building reliable infrastructure, observability systems, and automation workflows.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ Focus Areas
+
+- Kubernetes
+- Observability
+- CI/CD
+- Linux Systems
+- Infrastructure Automation
+- Cloud Infrastructure
+- Reliability Engineering
+
+---
+
+## 🛠 Tech Stack
+
+### Infrastructure & Cloud
+- Kubernetes
+- Docker
+- Terraform
+- AWS
+
+### Monitoring & Observability
+- Prometheus
+- Grafana
+- OpenTelemetry
+- Loki
+
+### Automation & Scripting
+- Bash
+- Python
+- GitHub Actions
+
+---
+
+## 🚀 Current Projects
+
+### Kubernetes Monitoring Stack
+Production-style monitoring stack using:
+- Prometheus
+- Grafana
+- Alertmanager
+- Kubernetes
+
+### Observability Lab
+Distributed tracing and centralized logging using:
+- OpenTelemetry
+- Jaeger
+- Loki
+
+### Infrastructure Automation
+Automation scripts for:
+- health checks
+- backups
+- log cleanup
+- monitoring
+
+---
+
+## 📚 Currently Learning
+
+- Kubernetes internals
+- Distributed systems
+- Production Engineering
+- Linux performance tuning
+- Reliability engineering practices
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: ADD_LINKEDIN_HERE
+- Email: ADD_EMAIL_HERE
